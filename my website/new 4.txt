@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Privacy Policy - Meri Tech Website</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Privacy Policy</h1>
+    <p>Ye simple privacy policy template hai. Aap isay customize kar ke rakho. Aapka data sirf contact purpose ke liye use hoga.</p>
+    <p>Ads aur analytics ke liye third-party cookies use ho sakti hain. Agar aapko detailed policy chahiye to main ready template de dunga.</p>
+    <p><a href="index.html">Back to Home</a></p>
+  </div>
+</body>
+</html>

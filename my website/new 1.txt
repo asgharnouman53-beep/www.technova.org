@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Meri Tech Website</title>
+  <meta name="description" content="Simple tech blog — tips, tutorials aur reviews." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1><a href="index.html">Meri Tech Website</a></h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="#posts">Posts</a>
+        <a href="#contact">Contact</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" id="home">
+      <h2>Welcome — Tech posts aur tips yahan milenge</h2>
+      <p>Ye demo website aap apni content se replace kar sakte ho.</p>
+    </section>
+
+    <section id="posts">
+      <h3>Recent Posts</h3>
+      <article class="card">
+        <h4>HTML Basics</h4>
+        <p>HTML se website ki bunyadi structure banti hai.</p>
+      </article>
+      <article class="card">
+        <h4>CSS Styling</h4>
+        <p>CSS se design aur layout control hota hai.</p>
+      </article>
+    </section>
+
+    <section id="contact">
+      <h3>Contact</h3>
+      <!-- Netlify-compatible form (agar aap Netlify use karo to ye serverless mail kaam karega) -->
+      <form id="contactForm" name="contact" data-netlify="true">
+        <input type="text" id="name" name="name" placeholder="Aapka Naam" required />
+        <input type="email" id="email" name="email" placeholder="Email" required />
+        <textarea id="message" name="message" placeholder="Message likhein..." required></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="year"></span> Meri Tech Website</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
